@@ -7,7 +7,7 @@
 <meta name="theme-color" content="#000000">
 <title>Nutria</title>
 <link rel="manifest" href="manifest.webmanifest">
-<link rel="icon" href="icono-192.png">
+<link rel="icon" href="nutria-celeste-192.png">
 <style>
 body{margin:0;min-height:100vh;display:grid;place-content:center;justify-items:center;gap:20px;padding:24px;box-sizing:border-box;background:#000;color:#fff;font:18px/1.5 system-ui,sans-serif;text-align:center}
 img{border-radius:50%}h1{margin:0}p{margin:0;max-width:30ch;color:#ccc}
@@ -15,7 +15,7 @@ button{border:0;border-radius:16px;padding:16px 40px;background:#58cc02;color:#0
 </style>
 </head>
 <body>
-<img src="icono-512.png" width="144" height="144" alt="">
+<img src="nutria-celeste-512.png" width="144" height="144" alt="">
 <h1>Nutria</h1>
 <button id="instalar" hidden>Instalar</button>
 <p id="ayuda">Si no ves el botón, toca ⋮ arriba a la derecha y luego «Instalar y crear acceso directo» › «Instalar».</p>
@@ -24,7 +24,7 @@ const boton = document.getElementById("instalar"), ayuda = document.getElementBy
 let aviso;
 addEventListener("beforeinstallprompt", e => { e.preventDefault(); aviso = e; boton.hidden = false; });
 boton.addEventListener("click", () => { aviso.prompt(); boton.hidden = true; });
-addEventListener("appinstalled", () => { boton.hidden = true; ayuda.textContent = "Instalada. Busca el icono verde en tu pantalla de inicio."; });
+addEventListener("appinstalled", () => { boton.hidden = true; ayuda.textContent = "Instalada. Busca la carita de la nutria en tu pantalla de inicio."; });
 </script>
 </body>
 </html>
